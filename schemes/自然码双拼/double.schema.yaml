@@ -50,7 +50,7 @@ speller:
   alphabet: 'zyxwvutsrqponmlkjihgfedcba1234567890'
   delimiter: " '"
   algebra:
-    # 消除非小写字母
+    # 关闭数字、英文候选
     - erase/.*[^a-z].*/
 
     - "erase/^xx$/"

@@ -19,7 +19,7 @@ schema:
     由 SivanLaai 补充：
       1. 支持符号输入
       2. 支持笔画反查
-    由 warm-ice0x00 添加定制简体中文语言模型。
+    由 warm-ice0x00 添加搜狗输入法系统词库。
   dependencies:
     - emoji
     - stroke
@@ -89,7 +89,7 @@ speller:
   alphabet: zyxwvutsrqponmlkjihgfedcba
   delimiter: " '"
   algebra:
-    # 消除非小写字母
+    # 关闭数字、英文候选
     - erase/.*[^a-z].*/
 
     # 基础
