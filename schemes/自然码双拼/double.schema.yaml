@@ -50,6 +50,9 @@ speller:
   alphabet: 'zyxwvutsrqponmlkjihgfedcba1234567890'
   delimiter: " '"
   algebra:
+    # 关闭数字、英文候选
+    - erase/.*[^a-z].*/
+
     - "erase/^xx$/"
     - "derive/^([jqxy])u$/$1v/"
     - "derive/^([aoe])([ioun])$/$1$1$2/"

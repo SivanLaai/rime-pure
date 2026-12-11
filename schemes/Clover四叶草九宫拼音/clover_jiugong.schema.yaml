@@ -54,6 +54,9 @@ speller:
   alphabet: 'zyxwvutsrqponmlkjihgfedcba1234567890'
   delimiter: " '"
   algebra:
+    # 关闭数字、英文候选
+    - erase/.*[^a-z].*/
+
     - "xlit|12345|+_*^0|"
     - erase/^xx$/
     - abbrev/^([a-z]).+$/$1/
